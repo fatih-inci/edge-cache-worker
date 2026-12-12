@@ -1,6 +1,6 @@
 # edge-cache-worker
 
-[![CI](https://github.com/fatih255/edge-cache-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/fatih255/edge-cache-worker/actions/workflows/ci.yml)
+[![CI](https://github.com/fatih-inci/edge-cache-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/fatih-inci/edge-cache-worker/actions/workflows/ci.yml)
 
 A Cloudflare Worker that sits in front of an origin serving an embed script and a JSON config API, and cuts origin traffic with normalized cache keys, stale-while-revalidate and edge security headers.
 
